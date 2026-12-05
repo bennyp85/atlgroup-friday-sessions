@@ -112,10 +112,10 @@ export default function Program() {
                 href={res.url}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-lg border bg-card px-4 py-3 text-lg font-semibold text-primary no-underline hover:bg-secondary"
+                className="inline-flex min-h-12 items-center gap-2.5 rounded-lg border-2 border-input bg-card px-5 py-3 text-lg font-semibold text-primary no-underline hover:bg-secondary"
               >
-                <ExternalLink className="h-5 w-5" aria-hidden />
-                {res.label}
+                <ExternalLink className="h-5 w-5 shrink-0" aria-hidden />
+                <span>{res.label}</span>
               </a>
             </li>
           ))}

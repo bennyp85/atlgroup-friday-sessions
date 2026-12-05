@@ -45,7 +45,7 @@ export interface Session {
 
 export const TERMS = ['Term 4 2026', 'Term 3 2026'] as const
 
-const DRIVE = {
+export const DRIVE = {
   groupFolder:
     'https://drive.google.com/drive/folders/1lhDIdKHuyCf67-QvFmAqGK1RobGzUrp-',
   week4Agenda:
@@ -64,9 +64,136 @@ const DRIVE = {
     'https://docs.google.com/presentation/d/1Q2S3MCtip5qZS-PilWvVKwK3AC7mr6HplVp-djzijBs/edit',
   passwordsMFA:
     'https://drive.google.com/file/d/1lJznqjqzhOtz4QkMi1rLyr3PqQ-i48g_/view',
+  term4Folder:
+    'https://drive.google.com/drive/folders/1iA5m5-ANkjHBYAPBokXE38TJ8K9Iz3jg',
+  notYourDeviceSlides:
+    'https://drive.google.com/file/d/1RUCno9CxtiKVRMjEwaVTCfCTmNrxQyCy/view',
+  techConfidenceSlides:
+    'https://drive.google.com/file/d/1Edsbg3ky3fqowa2d2CYJV0tvIk1yzohb/view',
+  gmailAndApps:
+    'https://drive.google.com/file/d/1_70x3a6OndyExSlOAXRAh_EF1zVH8YYh/view',
 }
 
 export const sessions: Session[] = [
+  {
+    id: 't4w7',
+    term: 'Term 4 2026',
+    week: 7,
+    dateLabel: 'Friday 4 December 2026',
+    title: 'Term 4 Wrap-up Session',
+    tagline:
+      '[TO ADD: Wrap-up session summary — slides, notes and walkthroughs for Friday 4 December 2026 are not yet in the Term 4 Google Drive folder.]',
+    topics: [
+      '[TO ADD: Topics covered in the 4 December 2026 wrap-up session]',
+    ],
+    discussion: [
+      '[TO ADD: Wrap-up discussion points once session notes are added to the Term 4 Drive folder]',
+    ],
+    walkthroughs: [],
+    lessons: [
+      {
+        title: '[TO ADD: Key takeaways from the wrap-up session]',
+        text: '[TO ADD: Lessons learned from Friday 4 December 2026 once slides or notes are uploaded to the Term 4 Drive folder.]',
+      },
+    ],
+    resources: [
+      { label: 'ATLGroup Term 4 Google Drive folder', url: DRIVE.term4Folder, kind: 'folder' },
+    ],
+    status: 'awaiting-recap',
+  },
+  {
+    id: 't4w6',
+    term: 'Term 4 2026',
+    week: 6,
+    dateLabel: 'Friday 27 November 2026',
+    title: 'Not Your Device — Confidence, Competence & Comfort',
+    tagline:
+      'Working in groups of two or three on an unfamiliar phone or tablet to practise Confidence, Competence and Comfort — six hands-on tasks with screenshots saved to Google Drive, staying non-reactive with pop-ups, and late-November tech news.',
+    topics: [
+      'The three pillars: Confidence, Competence and Comfort with everyday tech',
+      'Not-Your-Device Challenge: exploring an unfamiliar phone or tablet calmly in groups of 2–3',
+      'Four-step evidence routine: complete the task, take a screenshot, save to Google Drive SCREENSHOTS, move on',
+      'Six hands-on tasks: Bin recovery, vibrate mode, Bluetooth off, uninstalling the BOM app, Google Lens and sharing the SCREENSHOTS folder',
+      'Staying non-reactive when unexpected pop-ups or alerts appear',
+      'Tech news: Nvidia leadership update and Black Friday / Cyber Monday smart shopping',
+    ],
+    discussion: [
+      'Which of the six challenge tasks felt easiest on an unfamiliar device, and which one surprised you?',
+      'What helped you find your way — looking for the Settings gear icon, scanning headings, or talking it through together?',
+      'What is one setting you used to hesitate to touch, and which habit feels easiest to practise this week?',
+    ],
+    walkthroughs: [
+      {
+        title: 'The four-step screenshot and save routine',
+        intro:
+          'The simple loop we used in the Not-Your-Device Challenge so none of our work went missing.',
+        steps: [
+          { title: 'Complete the task', detail: 'Finish the task together on the phone or tablet.' },
+          { title: 'Take a screenshot', detail: 'Capture a screenshot showing the completed result.' },
+          { title: 'Save to Google Drive', detail: 'Place the screenshot into the SCREENSHOTS folder in Google Drive.' },
+          { title: 'Move to the next task', detail: 'Check the task off and move on to the next challenge card.' },
+        ],
+      },
+      {
+        title: 'Not-Your-Device Challenge: six hands-on tasks',
+        intro:
+          'Six everyday jobs we practised in groups of two or three on a phone or tablet we were less familiar with.',
+        steps: [
+          { title: 'Recover a file in the Bin', detail: 'Open the Files or Drive app, locate the Bin, and restore a deleted file back to its folder.' },
+          { title: 'Put the device on vibrate mode', detail: 'Use Quick Settings or Sound settings to switch the device ringer to vibrate mode.' },
+          { title: 'Turn off Bluetooth', detail: 'Find the Bluetooth toggle in Quick Settings or Connections and switch it off.' },
+          { title: 'Delete the BOM app', detail: 'Press and hold the BOM app icon (or open App settings) and uninstall it.' },
+          { title: 'Use Google Lens', detail: 'Open Google Lens from the search bar or camera and scan an object in the room.' },
+          { title: 'Share the SCREENSHOTS folder', detail: 'Open Google Drive, find the SCREENSHOTS folder, and share the link with the WhatsApp group.' },
+        ],
+      },
+      {
+        title: 'Pause before tapping an unexpected pop-up',
+        intro:
+          'Being non-reactive is one of the best everyday safety habits on any phone, tablet or computer.',
+        steps: [
+          { title: 'Stop and take a breath', detail: 'When an unexpected pop-up, warning or alert appears, pause instead of tapping right away.' },
+          { title: 'Scan the main heading calmly', detail: 'You do not need to read every word — look at the heading and main buttons to see if it makes sense.' },
+          { title: 'Close it or ask someone you trust', detail: 'If it feels sudden or suspicious, close the window or bring it to the group before clicking.' },
+        ],
+      },
+    ],
+    lessons: [
+      {
+        title: 'Confidence grows when you explore',
+        text: 'Modern phones and tablets are forgiving — you can adjust text size, brightness or volume and always change a setting back. Expect occasional layout updates calmly.',
+      },
+      {
+        title: 'Competence means knowing where to look',
+        text: 'Nobody reads every single word on a screen. Scan headings, icons and main buttons, and look for the small gear symbol to open Settings on almost any device or app.',
+      },
+      {
+        title: 'Stay relaxed, curious and non-reactive',
+        text: 'Pause and talk it through before tapping an unfamiliar prompt. Two pairs of eyes spot icons faster than one, and you cannot break a device just by looking around.',
+      },
+      {
+        title: 'Shop smart in Black Friday and Cyber Monday sales',
+        text: 'Compare exact model numbers across two or three Australian stores, check the return rules before buying, and watch out for fake deal emails.',
+      },
+    ],
+    faq: [
+      {
+        q: 'Why practise on someone else’s phone or tablet?',
+        a: 'Feeling slightly unfamiliar with the layout is the whole point — it lets you practise finding familiar icons like the Settings gear, Quick Settings and the Bin calmly together, without worrying about breaking your own device.',
+      },
+      {
+        q: 'Do I need to read every word on the screen before tapping?',
+        a: 'No. Experienced users scan headings, familiar icons and main buttons like Next, Save or the gear icon, and pause if an unexpected pop-up appears.',
+      },
+    ],
+    resources: [
+      { label: 'Slides: Not-Your-Device Challenge', url: DRIVE.notYourDeviceSlides, kind: 'slides' },
+      { label: 'Slides: Confidence, Competence & Comfort with Tech', url: DRIVE.techConfidenceSlides, kind: 'slides' },
+      { label: 'ATLGroup Term 4 Google Drive folder', url: DRIVE.term4Folder, kind: 'folder' },
+    ],
+    status: 'recap',
+    highlight: true,
+  },
   {
     id: 't4w5',
     term: 'Term 4 2026',
@@ -162,7 +289,6 @@ export const sessions: Session[] = [
     ],
     resources: [],
     status: 'recap',
-    highlight: true,
   },
   {
     id: 't4w4',
